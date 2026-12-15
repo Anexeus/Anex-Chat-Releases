@@ -131,3 +131,8 @@ dialog::backdrop{background:#070510e8}
  .tools button[aria-pressed=true] span{position:absolute;display:block;left:0;top:66px}
  .split .hint{margin:0}
 }
+
+/* Reserve each screen's bounds before the first image arrives. */
+.zoom img,.device img{aspect-ratio:540 / 1116}
+dialog img{width:min(86vw,41dvh);aspect-ratio:540 / 1116;background:#191626}
+dialog button{z-index:1}
