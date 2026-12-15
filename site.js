@@ -36,7 +36,7 @@ for (const group of document.querySelectorAll('[role=group]')) {
       for (const card of previews) {
         const img = card.querySelector('img')
         const kind = card.classList.contains('editor') ? tool : card.closest('article').querySelector('h3').textContent.toLowerCase()
-        const src = 'images/418/' + kind + '-' + theme + '.png'
+        const src = 'images/419/' + kind + '-' + theme + '.png'
         if (img.getAttribute('src') !== src) {
           card.href = src
           img.src = src

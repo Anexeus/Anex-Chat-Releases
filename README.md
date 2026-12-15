@@ -10,7 +10,7 @@
 
 ## Inside Anex Chat
 
-**[Build 418](https://github.com/Anexeus/Anex-Chat-Releases/releases/tag/anex-android-418)** adds full-screen editing, a video timeline and the option to edit a copy of a photo from a conversation.
+**[Build 419](https://github.com/Anexeus/Anex-Chat-Releases/releases/tag/anex-android-419)** brings violet and lilac accents to chats, calls, Settings and the media editors. Look for the new launcher and invitation logo, the centered back arrow and the paper-plane Send button.
 
 - **Chats** — Pin a conversation, filter unread messages or keep reminders in Private notes.
 - **Calls** — Start a voice or video call, share your screen or use picture-in-picture.
@@ -19,31 +19,31 @@
 ### Dark mode
 
 <div align="center">
-  <a href="images/418/chats-dark.png"><img width="31%" src="images/418/chats-dark.png" alt="chats in dark mode"></a>
-  <a href="images/418/calls-dark.png"><img width="31%" src="images/418/calls-dark.png" alt="calls in dark mode"></a>
-  <a href="images/418/settings-dark.png"><img width="31%" src="images/418/settings-dark.png" alt="settings in dark mode"></a>
+  <a href="images/419/chats-dark.png"><img width="31%" src="images/419/chats-dark.png" alt="chats in dark mode"></a>
+  <a href="images/419/calls-dark.png"><img width="31%" src="images/419/calls-dark.png" alt="calls in dark mode"></a>
+  <a href="images/419/settings-dark.png"><img width="31%" src="images/419/settings-dark.png" alt="settings in dark mode"></a>
   <br><sub>Chats &nbsp; · &nbsp; Calls &nbsp; · &nbsp; Settings</sub>
 </div>
 
 ### Light mode
 
 <div align="center">
-  <a href="images/418/chats-light.png"><img width="31%" src="images/418/chats-light.png" alt="chats in light mode"></a>
-  <a href="images/418/calls-light.png"><img width="31%" src="images/418/calls-light.png" alt="calls in light mode"></a>
-  <a href="images/418/settings-light.png"><img width="31%" src="images/418/settings-light.png" alt="settings in light mode"></a>
+  <a href="images/419/chats-light.png"><img width="31%" src="images/419/chats-light.png" alt="chats in light mode"></a>
+  <a href="images/419/calls-light.png"><img width="31%" src="images/419/calls-light.png" alt="calls in light mode"></a>
+  <a href="images/419/settings-light.png"><img width="31%" src="images/419/settings-light.png" alt="settings in light mode"></a>
   <br><sub>Chats &nbsp; · &nbsp; Calls &nbsp; · &nbsp; Settings</sub>
 </div>
 
-<sub>Captured on Android with build 418. Names, avatars and activity use sample data. Select any screen to enlarge it.</sub>
+<sub>Captured on Android with build 419. Names, avatars and activity use sample data. Select any screen to enlarge it.</sub>
 
 ## Edit before sending
 
-Tap the **paperclip** and select one photo or video. Add a caption, check the recipient and tap **Send**. The checkmark returns you to the draft. For multiple attachments, tap the pencil on a preview.
+Tap the **paperclip** and select one photo or video. Add a caption, check the recipient and tap the **Send** paper plane. The checkmark returns you to the draft. For multiple attachments, tap the pencil on a preview.
 
 <div align="center">
-  <a href="images/418/photo-dark.png"><img width="31%" src="images/418/photo-dark.png" alt="photo editor in build 418"></a>
-  <a href="images/418/crop-dark.png"><img width="31%" src="images/418/crop-dark.png" alt="crop editor in build 418"></a>
-  <a href="images/418/video-dark.png"><img width="31%" src="images/418/video-dark.png" alt="video editor in build 418"></a>
+  <a href="images/419/photo-dark.png"><img width="31%" src="images/419/photo-dark.png" alt="photo editor in build 419"></a>
+  <a href="images/419/crop-dark.png"><img width="31%" src="images/419/crop-dark.png" alt="crop editor in build 419"></a>
+  <a href="images/419/video-dark.png"><img width="31%" src="images/419/video-dark.png" alt="video editor in build 419"></a>
   <br><sub>Full-screen photo editor &nbsp; · &nbsp; Crop grid &nbsp; · &nbsp; Video timeline</sub>
 </div>
 
@@ -51,7 +51,7 @@ Tap the **paperclip** and select one photo or video. Add a caption, check the re
 - **Crop** — Drag the corners, rotate or flip, then choose **Done**.
 - **Video** — Drag the timeline handles, preview the clip and toggle sound. The start snaps forward to a video keyframe.
 
-The editing canvas stays dark in light mode too. [Photo](images/418/photo-light.png) · [Crop](images/418/crop-light.png) · [Video](images/418/video-light.png)
+The editing canvas stays dark in light mode too. [Photo](images/419/photo-light.png) · [Crop](images/419/crop-light.png) · [Video](images/419/video-light.png)
 
 ## Get started
 
