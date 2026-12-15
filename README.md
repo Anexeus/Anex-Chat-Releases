@@ -1,70 +1,57 @@
 <div align="center">
-  <img src="images/anex.png" alt="" width="88">
+  <img src="images/anex.png" alt="Anex Chat" width="86">
   <h1>Anex Chat</h1>
-  <p>Private chats, group conversations and one-to-one calls for Android.</p>
-  <h3><a href="https://github.com/Anexeus/Anex-Chat-Releases/releases/latest/download/Anex-Chat.apk">Download the signed Android APK ↓</a></h3>
-  <p>ARM64 &nbsp;·&nbsp; Android 8.0 or later &nbsp;·&nbsp; <a href="https://github.com/Anexeus/Anex-Chat-Releases/releases/latest">Release notes</a></p>
-  <p><a href="#inside-anex-chat">Screenshots</a> &nbsp;·&nbsp; <a href="#edit-before-sending">Media editors</a> &nbsp;·&nbsp; <a href="#get-started">Get started</a> &nbsp;·&nbsp; <a href="https://anexeus.github.io/Anex-Chat-Releases/">Share the app</a></p>
-  <p><a href="https://buymeacoffee.com/anexeus"><img src="https://img.shields.io/badge/Buy_me_a_coffee-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=101010" alt="Buy me a coffee"></a></p>
+  <p>Private messaging, group chats and one-to-one voice and video calls on Android.</p>
+  <a href="https://github.com/Anexeus/Anex-Chat-Releases/releases/latest/download/Anex-Chat.apk"><img src="https://img.shields.io/badge/Download_APK-6844CC?style=for-the-badge&logo=android&logoColor=white" alt="Download the latest signed APK"></a>
+  <a href="https://buymeacoffee.com/anexeus"><img src="https://img.shields.io/badge/Buy_me_a_coffee-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=101010" alt="Buy me a coffee"></a>
+  <p>Android 8.0+ &nbsp; · &nbsp; ARM64 &nbsp; · &nbsp; <a href="https://github.com/Anexeus/Anex-Chat-Releases/releases/latest">Release notes and source</a></p>
+  <a href="https://anexeus.github.io/Anex-Chat-Releases/">Interactive tour</a> &nbsp; · &nbsp; <a href="#edit-before-sending">Photo and video editors</a> &nbsp; · &nbsp; <a href="#get-started">Installation</a>
 </div>
 
 ## Inside Anex Chat
 
-**[Build 418](https://github.com/Anexeus/Anex-Chat-Releases/releases/tag/anex-android-418)** introduces a full-screen editor, a video timeline and a jade launcher icon. Messages also scroll through the gaps between the chat header controls.
+**[Build 418](https://github.com/Anexeus/Anex-Chat-Releases/releases/tag/anex-android-418)** adds full-screen editing, a video timeline and the option to edit a copy of a photo from a conversation.
 
-[Explore the app in your browser](https://anexeus.github.io/Anex-Chat-Releases/) or choose a screenshot below. These previews show build 416 with sample conversations.
-
-### Light mode
-
-<div align="center">
-  <a href="images/416/chats-light.png"><img src="images/416/chats-light.png" width="31%" alt="chats in light mode"></a>
-  <a href="images/416/calls-light.png"><img src="images/416/calls-light.png" width="31%" alt="calls in light mode"></a>
-  <a href="images/416/settings-light.png"><img src="images/416/settings-light.png" width="31%" alt="settings in light mode"></a>
-  <br><sub>Chats &nbsp; · &nbsp; Calls &nbsp; · &nbsp; Settings</sub>
-</div>
+- **Chats** — Pin a conversation, filter unread messages or keep reminders in Private notes.
+- **Calls** — Start a voice or video call, share your screen or use picture-in-picture.
+- **Settings** — Pick a theme, change your ringtone, manage backups or replay the quick guide.
 
 ### Dark mode
 
 <div align="center">
-  <a href="images/416/chats-dark.png"><img src="images/416/chats-dark.png" width="31%" alt="chats in dark mode"></a>
-  <a href="images/416/calls-dark.png"><img src="images/416/calls-dark.png" width="31%" alt="calls in dark mode"></a>
-  <a href="images/416/settings-dark.png"><img src="images/416/settings-dark.png" width="31%" alt="settings in dark mode"></a>
+  <a href="images/418/chats-dark.png"><img width="31%" src="images/418/chats-dark.png" alt="chats in dark mode"></a>
+  <a href="images/418/calls-dark.png"><img width="31%" src="images/418/calls-dark.png" alt="calls in dark mode"></a>
+  <a href="images/418/settings-dark.png"><img width="31%" src="images/418/settings-dark.png" alt="settings in dark mode"></a>
   <br><sub>Chats &nbsp; · &nbsp; Calls &nbsp; · &nbsp; Settings</sub>
 </div>
 
-<sub>Captured on Android with build 416. Names, avatars, message previews and activity details use sample data for privacy. Select a screenshot to enlarge it.</sub>
+### Light mode
 
-- **Chats** — Pin conversations, filter by unread messages, create lists or save reminders in Private notes.
-- **Calls** — Start a voice or video call from your history. Share your screen or keep a video call visible in picture-in-picture.
-- **Settings** — Open **You → Settings** to change your theme, replay the seven-step guide or check for updates. You can also set a ringtone, enable app lock and manage backups.
+<div align="center">
+  <a href="images/418/chats-light.png"><img width="31%" src="images/418/chats-light.png" alt="chats in light mode"></a>
+  <a href="images/418/calls-light.png"><img width="31%" src="images/418/calls-light.png" alt="calls in light mode"></a>
+  <a href="images/418/settings-light.png"><img width="31%" src="images/418/settings-light.png" alt="settings in light mode"></a>
+  <br><sub>Chats &nbsp; · &nbsp; Calls &nbsp; · &nbsp; Settings</sub>
+</div>
+
+<sub>Captured on Android with build 418. Names, avatars and activity use sample data. Select any screen to enlarge it.</sub>
 
 ## Edit before sending
 
-Tap the **paperclip** and pick one photo or video to open the full-screen editor. Add a caption, check the recipient and tap **Send**, or use the checkmark to return to the draft. For multiple attachments, tap the pencil on a preview.
-
-### Photos
-
-Drag the crop handles, rotate, flip, draw or add text. To reuse a photo from a conversation, open it and choose **More → Edit a copy**. The original message stays intact.
-
-*Earlier photo editor in build 416*
+Tap the **paperclip** and select one photo or video. Add a caption, check the recipient and tap **Send**. The checkmark returns you to the draft. For multiple attachments, tap the pencil on a preview.
 
 <div align="center">
-  <a href="images/416/photo-light.png"><img src="images/416/photo-light.png" width="40%" alt="photo editor in light mode"></a>
-  <a href="images/416/photo-dark.png"><img src="images/416/photo-dark.png" width="40%" alt="photo editor in dark mode"></a>
-  <br><sub>Light mode &nbsp; · &nbsp; Dark mode</sub>
+  <a href="images/418/photo-dark.png"><img width="31%" src="images/418/photo-dark.png" alt="photo editor in build 418"></a>
+  <a href="images/418/crop-dark.png"><img width="31%" src="images/418/crop-dark.png" alt="crop editor in build 418"></a>
+  <a href="images/418/video-dark.png"><img width="31%" src="images/418/video-dark.png" alt="video editor in build 418"></a>
+  <br><sub>Full-screen photo editor &nbsp; · &nbsp; Crop grid &nbsp; · &nbsp; Video timeline</sub>
 </div>
 
-### Videos
+- **Photo** — Use **Aa** to add text or the pencil to draw. From an existing photo, choose **More → Edit a copy** to keep the original message intact.
+- **Crop** — Drag the corners, rotate or flip, then choose **Done**.
+- **Video** — Drag the timeline handles, preview the clip and toggle sound. The start snaps forward to a video keyframe.
 
-Drag the ends of the thumbnail timeline to trim the clip. Preview the result and mute the audio if needed. The start point snaps forward to the next video keyframe.
-
-*Earlier video editor in build 416*
-
-<div align="center">
-  <a href="images/416/video-light.png"><img src="images/416/video-light.png" width="40%" alt="video editor in light mode"></a>
-  <a href="images/416/video-dark.png"><img src="images/416/video-dark.png" width="40%" alt="video editor in dark mode"></a>
-  <br><sub>Light mode &nbsp; · &nbsp; Dark mode</sub>
-</div>
+The editing canvas stays dark in light mode too. [Photo](images/418/photo-light.png) · [Crop](images/418/crop-light.png) · [Video](images/418/video-light.png)
 
 ## Get started
 

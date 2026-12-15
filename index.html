@@ -2,107 +2,65 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="referrer" content="no-referrer">
-<meta name="description" content="Download Anex Chat for Android. Private messages, group chats, voice and video calls, and photo and video editing.">
-<meta property="og:title" content="Anex Chat for Android">
+<meta name="description" content="Download Anex Chat for Android. Private chats, group conversations, voice and video calls and full-screen media editing.">
+<meta property="og:title" content="Anex Chat — Private messaging for Android">
 <meta property="og:image" content="https://anexeus.github.io/Anex-Chat-Releases/images/anex.png">
-<title>Anex Chat — Private messaging for Android</title>
 <link rel="icon" href="images/anex.png">
-<style>
-*{box-sizing:border-box}
-:root{--ink:#092e28;--jade:#006b53;--muted:#44635c;--mint:#81f3cb;--line:#d2e3db}
-body{margin:0;background:#f8faf6;color:var(--ink);font:17px/1.55 system-ui,sans-serif}
-.wrap{width:min(1160px,90%);margin:auto}
-a{color:inherit;text-underline-offset:4px}
-nav,.brand,.links,.btn,.actions,footer,.tabs{display:flex;align-items:center;gap:20px;flex-wrap:wrap}
-nav,footer{justify-content:space-between;padding:24px 0}
-nav a,.btn,.brand{text-decoration:none;font-weight:600}
-nav a:hover,footer a:hover{color:var(--jade);text-decoration:underline}
-.brand{font-size:22px;letter-spacing:-.8px;gap:10px}
-.brand img{border-radius:26%}
-.links{font-size:15px;gap:28px}
-.coffee{display:inline-flex;align-items:center;gap:8px;padding:10px 17px;background:#ffe58e;border-radius:40px;color:#322813;font-size:15px;text-decoration:none;font-weight:650}
-svg{width:21px;height:21px;fill:none;stroke:currentColor;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.8}
-.hero{border-radius:38px;isolation:isolate;position:relative;overflow:hidden;background:radial-gradient(ellipse at 82% 85%,#2c9678 0%,transparent 56%),linear-gradient(110deg,#062d27,#0c473d);color:white;display:grid;grid-template-columns:51% 49%;align-items:center}
-.hero article{padding:78px 0 76px clamp(28px,5vw,74px);z-index:1}
-.label{font-size:12px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--jade)}
-.hero .label,.hero em{color:var(--mint);font-style:normal}
-h1,h2,h3{line-height:1.04;letter-spacing:-.055em;margin:0;font-weight:660}
-h1{font-size:clamp(52px,6.2vw,84px);margin:23px 0}
-h2{font-size:clamp(36px,4vw,58px);margin:14px 0 22px}
-h3{font-size:25px;letter-spacing:-.035em}
-p{color:var(--muted)}
-.hero p{max-width:416px;color:#d0e6dc;font-size:19px}
-.actions{margin:34px 0 14px;font-size:15px}
-.btn{padding:16px 23px;border-radius:40px;background:var(--mint);color:#07342a;gap:10px;font-size:16px}
-.btn:hover{background:#b8ffe4}
-small{font-size:13px;color:#b5d5c9}
-.phones{position:relative;align-self:end;width:100%;aspect-ratio:1/1.05;pointer-events:none}
-.phones:before{content:"";position:absolute;inset:14% 0 0 9%;border-radius:50%;border:1px solid #9cfdd332;box-shadow:0 0 0 55px #84ffce0b,0 0 0 110px #84ffce09,0 0 0 165px #84ffce08}
-.phones img,.preview img{width:47%;border-radius:14%/6.3%;border:6px solid #10201c;box-shadow:0 0 0 2px #97b2ab,0 26px 50px #021d1766}
-.phones img{position:absolute;left:43%;top:19%;transform:rotate(10deg)}
-.phones img:last-child{left:9%;top:9%;transform:rotate(-7deg)}
-section{margin:88px auto}
-.tour{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:6%}
-.preview{background:linear-gradient(140deg,#e2efe6,#c0ebda);border-radius:32px;padding:38px 15px;text-align:center}
-.preview img{width:min(245px,70%);display:block;margin:auto;box-shadow:0 14px 28px #184a3826}
-.tabs{gap:6px;margin:25px 0 16px}
-button{border:1px solid var(--line);background:transparent;color:var(--ink);padding:10px 15px;border-radius:28px;cursor:pointer;font:600 15px system-ui}
-button[aria-pressed=true]{background:var(--ink);color:white}
-button:hover{border-color:var(--jade)}
-#description{min-height:86px}
-.steps{border-block:1px solid var(--line);padding:58px 0}
-.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:5%;margin-top:36px}
-.grid b{display:block;color:var(--jade);margin-bottom:14px;font-size:14px}
-.support{display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap}
-.support p{margin:10px 0 0}
-footer{border-top:1px solid var(--line);font-size:14px}
-@media(max-width:900px){.hero{grid-template-columns:55% 45%}.hero article{padding:46px 0 46px 30px}.phones{align-self:center}.hero p{font-size:17px}.links{gap:15px}.actions{gap:14px}.tour{gap:4%}}
-@media(max-width:730px){nav .links>a:not(.coffee){display:none}.wrap{width:93%}.brand{font-size:19px}.coffee{font-size:13px;padding:9px 12px}nav{padding:16px 4px;gap:6px}.hero,.tour,.grid{grid-template-columns:1fr;gap:20px}.hero{border-radius:26px}.hero article{padding:38px 23px 0}.phones{width:min(94%,425px);margin:auto;aspect-ratio:1.32}.phones img{border-width:4px}.hero h1{font-size:clamp(41px,11vw,65px)}.actions{margin-top:24px}.btn{padding:14px 17px;font-size:15px}.tour article{grid-row:1}section{margin:56px auto;padding:0 9px}.steps{padding:34px 9px}.grid b{margin-bottom:7px}.grid p{margin:8px 0}#description{min-height:0}.tabs{margin-top:18px}footer .links{font-size:13px}}
-</style>
+<link rel="preload" href="fonts/manrope.woff2" as="font" type="font/woff2" crossorigin>
+<title>Anex Chat — Private messaging for Android</title>
+<link rel="stylesheet" href="site.css">
 </head>
-<body>
-<nav class="wrap" aria-label="Main"><a class="brand" href="./"><img width="40" height="40" src="images/anex.png" alt="">Anex Chat</a>
-<div class="links"><a href="#tour">Explore</a><a href="#start">Get started</a><a href="https://github.com/Anexeus/Anex-Chat-Releases">GitHub</a><a class="coffee" href="https://buymeacoffee.com/anexeus"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 8h14v6a6 6 0 0 1-6 6H9a6 6 0 0 1-6-6ZM17 9h2a3 3 0 0 1 0 6h-2M6 5V2m4 3V2m4 3V2"/></svg>Buy me a coffee</a></div></nav>
-<main class="wrap">
-<div class="hero"><article><div class="label">Anex Chat for Android</div>
-<h1>Private chats.<br><em>Real voices.</em></h1>
-<p>Message friends, share photos and start a voice or video call. Connect with a QR code or a private invite link.</p>
-<div class="actions"><a class="btn" href="https://github.com/Anexeus/Anex-Chat-Releases/releases/latest/download/Anex-Chat.apk"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>Download APK</a><a href="https://github.com/Anexeus/Anex-Chat-Releases/releases/latest">Release notes ↗</a></div>
-<small>Latest signed version &nbsp;·&nbsp; Android 8.0+ &nbsp;·&nbsp; ARM64</small></article>
-<div class="phones" aria-hidden="true"><img src="images/416/calls-light.png" alt=""><img src="images/416/chats-dark.png" alt=""></div></div>
-<section class="tour" id="tour"><div class="preview"><a id="full" href="images/416/chats-light.png"><img id="shot" src="images/416/chats-light.png" alt="Chats in light mode"></a></div>
-<article><div class="label">Inside Anex</div><h2>See it in action.</h2>
-<div class="tabs" id="views" role="group" aria-label="Preview screen"><button aria-pressed="true">Chats</button><button>Calls</button><button>Settings</button><button>Photo</button><button>Video</button></div>
-<p id="description" aria-live="polite">Pin conversations, filter unread messages and keep reminders in Private notes.</p>
-<div class="tabs" id="themes" role="group" aria-label="Preview theme"><button aria-pressed="true">Light</button><button>Dark</button></div>
-<p style="font-size:13px">Build 416 previews with sample data. <a href="https://github.com/Anexeus/Anex-Chat-Releases/releases/latest">See what’s changed</a>.</p></article></section>
-<section class="steps" id="start"><div class="label">Get started</div><h2>From download to first chat.</h2>
-<div class="grid"><div><b>01</b><h3>Install Anex</h3><p><a href="https://github.com/Anexeus/Anex-Chat-Releases/releases/latest/download/Anex-Chat.apk">Download the latest APK</a> and open it on Android. Updating? Keep your existing app installed to preserve your chats.</p></div>
-<div><b>02</b><h3>Add a friend</h3><p>Create a profile, then tap <strong>+ → My code</strong> in Chats. Share your invite privately or scan a friend’s code.</p></div>
-<div><b>03</b><h3>Share a moment</h3><p>Tap the paperclip and select a photo or video. Crop, draw or trim, then add a caption before you send.</p></div></div></section>
-<section class="support"><div><h3>Support Anex Chat</h3><p>Enjoying the app? Help fund the next update.</p></div><a class="coffee" href="https://buymeacoffee.com/anexeus"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 8h14v6a6 6 0 0 1-6 6H9a6 6 0 0 1-6-6ZM17 9h2a3 3 0 0 1 0 6h-2M6 5V2m4 3V2m4 3V2"/></svg>Buy me a coffee</a></section>
-</main><footer class="wrap"><strong>Anex Chat · Anexeus</strong><div class="links"><a href="https://github.com/Anexeus/Anex-Chat-Releases/blob/main/TERMS.md">Terms &amp; privacy</a><a href="https://github.com/Anexeus/Anex-Chat-Releases/blob/main/CREDITS.md">Credits</a><a href="https://github.com/Anexeus/Anex-Chat-Releases/releases/latest">Source</a><a href="https://github.com/Anexeus/Anex-Chat-Releases/issues">Report an issue</a></div></footer>
-<script>
-const copy = {
- Chats: document.getElementById('description').textContent,
- Calls: 'Make one-to-one voice or video calls. Share your screen or keep the conversation visible in picture-in-picture.',
- Settings: 'Choose a theme, change your ringtone, set up app lock or replay the quick guide.',
- Photo: 'Edit a photo before sending. The latest editor also lets you draw, add text and adjust the crop by hand.',
- Video: 'Choose the part of a clip you want to send and mute its audio. The latest editor includes a thumbnail timeline.'
-};
-for(const group of document.querySelectorAll('.tabs')){
- group.querySelectorAll('button').forEach(b=>{b.onclick=()=>{
-  for(const item of group.children)item.setAttribute('aria-pressed',String(item===b));
-  const selected=id=>document.querySelector('#'+id+' [aria-pressed=true]').textContent;
-  const view=selected('views'), theme=selected('themes').toLowerCase();
-  const img=document.getElementById('shot');
-  img.src='images/416/'+view.toLowerCase()+'-'+theme+'.png';
-  img.alt=view+' in '+theme+' mode';
-  document.getElementById('full').href=img.src;
-  document.getElementById('description').textContent=copy[view];
- }});
-}
-</script>
+<body id="top">
+<header class="wrap"><a class="logo" href="#top"><img width="38" height="38" src="images/anex.png" alt="">Anex Chat</a>
+<nav aria-label="Main" id="links"><a href="#tour">Explore</a><a href="#edit">Editors</a><a href="#start">Get started</a><a href="https://github.com/Anexeus/Anex-Chat-Releases">GitHub ↗</a></nav>
+<a class="coffee" href="https://buymeacoffee.com/anexeus"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 8h14v6a6 6 0 0 1-6 6H9a6 6 0 0 1-6-6ZM17 9h2a3 3 0 0 1 2 6h-3M6 5V2m4 3V2m4 3V2"/></svg>Buy me a coffee</a>
+<button id="menu" aria-label="Menu" aria-controls="links" aria-expanded="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 8h18M3 16h18"/></svg></button>
+</header>
+<main>
+<div class="stage">
+<svg viewBox="0 0 1440 800" class="waves" preserveAspectRatio="none" aria-hidden="true"><defs><linearGradient id="line"><stop stop-color="#744dff" stop-opacity=".2"/><stop offset=".46" stop-color="#997bff"/><stop offset=".83" stop-color="#f6adff"/><stop offset="1" stop-color="#866fff"/></linearGradient></defs><g stroke="url(#line)" fill="none"><path d="M-40 520 Q230 760 500 540 T1000 510 T1550 200"/><path d="M-40 526 Q230 758 500 544 T1000 505 T1550 207"/><path d="M-40 532 Q230 756 500 548 T1000 500 T1550 214"/><path d="M-40 538 Q230 754 500 552 T1000 495 T1550 221"/><path d="M-40 544 Q230 752 500 556 T1000 490 T1550 228"/><path d="M-40 550 Q230 750 500 560 T1000 485 T1550 235"/><path d="M-40 556 Q230 748 500 564 T1000 480 T1550 242"/><path d="M-40 562 Q230 746 500 568 T1000 475 T1550 249"/><path d="M-40 568 Q230 744 500 572 T1000 470 T1550 256"/><path d="M-40 574 Q230 742 500 576 T1000 465 T1550 263"/><path d="M-40 580 Q230 740 500 580 T1000 460 T1550 270"/><path d="M-40 586 Q230 738 500 584 T1000 455 T1550 277"/><path d="M-40 592 Q230 736 500 588 T1000 450 T1550 284"/><path d="M-40 598 Q230 734 500 592 T1000 445 T1550 291"/><path d="M-40 604 Q230 732 500 596 T1000 440 T1550 298"/><path d="M-40 610 Q230 730 500 600 T1000 435 T1550 305"/><path d="M-40 616 Q230 728 500 604 T1000 430 T1550 312"/><path d="M-40 622 Q230 726 500 608 T1000 425 T1550 319"/><path d="M-40 628 Q230 724 500 612 T1000 420 T1550 326"/><path d="M-40 634 Q230 722 500 616 T1000 415 T1550 333"/><path d="M-40 640 Q230 720 500 620 T1000 410 T1550 340"/><path d="M-40 646 Q230 718 500 624 T1000 405 T1550 347"/><path d="M-40 652 Q230 716 500 628 T1000 400 T1550 354"/><path d="M-40 658 Q230 714 500 632 T1000 395 T1550 361"/><path d="M-40 664 Q230 712 500 636 T1000 390 T1550 368"/><path d="M-40 670 Q230 710 500 640 T1000 385 T1550 375"/><path d="M-40 676 Q230 708 500 644 T1000 380 T1550 382"/><path d="M-40 682 Q230 706 500 648 T1000 375 T1550 389"/><path d="M-40 688 Q230 704 500 652 T1000 370 T1550 396"/><path d="M-40 694 Q230 702 500 656 T1000 365 T1550 403"/><path d="M-40 700 Q230 700 500 660 T1000 360 T1550 410"/><path d="M-40 706 Q230 698 500 664 T1000 355 T1550 417"/><path d="M-40 712 Q230 696 500 668 T1000 350 T1550 424"/><path d="M-40 718 Q230 694 500 672 T1000 345 T1550 431"/><path d="M-40 724 Q230 692 500 676 T1000 340 T1550 438"/><path d="M-40 730 Q230 690 500 680 T1000 335 T1550 445"/><path d="M-40 736 Q230 688 500 684 T1000 330 T1550 452"/><path d="M-40 742 Q230 686 500 688 T1000 325 T1550 459"/></g></svg>
+<div class="wrap hero">
+<div class="intro">
+<a class="tag" href="https://github.com/Anexeus/Anex-Chat-Releases/releases/tag/anex-android-418"><i></i>Build 418 &nbsp; · &nbsp; Full-screen editing ↗</a>
+<h1>Say more.<br><em>Stay close.</em></h1>
+<p>Private chats, group messages and video calls on Android. Invite friends with a QR code and share the moments that matter.</p>
+<div class="actions"><a class="cta" href="https://github.com/Anexeus/Anex-Chat-Releases/releases/latest/download/Anex-Chat.apk"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>Download APK</a><a class="secondary" href="#tour">Explore app ↓</a></div>
+<small>Latest signed APK &nbsp; · &nbsp; Android 8.0+ &nbsp; · &nbsp; ARM64</small>
+</div>
+<div class="art" aria-hidden="true">
+<div class="orbit"></div>
+<div class="device"><img src="images/418/chats-dark.png" alt="" fetchpriority="high"></div>
+<div class="note"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8v8m4-12v16m4-13v10m4-12v14m4-10v6"/></svg><div><b style="height:6px"></b><b style="height:22px"></b><b style="height:26px"></b><b style="height:15px"></b><b style="height:10px"></b><b style="height:14px"></b><b style="height:10px"></b><b style="height:6px"></b><b style="height:9px"></b><b style="height:16px"></b><b style="height:17px"></b><b style="height:6px"></b><b style="height:22px"></b><b style="height:27px"></b><b style="height:17px"></b><b style="height:12px"></b><b style="height:23px"></b><b style="height:20px"></b><b style="height:9px"></b><b style="height:10px"></b><b style="height:8px"></b><b style="height:8px"></b><b style="height:6px"></b><b style="height:15px"></b><b style="height:22px"></b><b style="height:16px"></b><b style="height:13px"></b></div>0:12</div>
+<div class="mini"><img src="images/418/photo-dark.png" alt=""><span>Sunset tonight ✨</span></div>
+</div></div></div>
+<section class="wrap" id="tour">
+<div class="lead"><div><div class="kicker">App tour &nbsp; / &nbsp; 418</div><h2>Inside Anex Chat</h2></div>
+<div class="switch" role="group" aria-label="Screenshot theme"><button aria-pressed="true">Dark</button><button aria-pressed="false">Light</button></div></div>
+<div class="cards">
+<article><h3>Chats</h3><p>Keep friends and groups close with pinned chats, custom lists and unread filters.</p><a class="zoom" href="images/418/chats-dark.png"><img src="images/418/chats-dark.png" alt="Chats in dark mode" loading="lazy"></a></article>
+<article><h3>Calls</h3><p>Start a voice or video call, share your screen or switch to picture-in-picture.</p><a class="zoom" href="images/418/calls-dark.png"><img src="images/418/calls-dark.png" alt="Calls in dark mode" loading="lazy"></a></article>
+<article><h3>Settings</h3><p>Set a ringtone, change your theme, manage backups or turn on app lock.</p><a class="zoom" href="images/418/settings-dark.png"><img src="images/418/settings-dark.png" alt="Settings in dark mode" loading="lazy"></a></article>
+</div>
+<p class="hint">Tap any screen to enlarge it. Previews use sample names and conversations.</p></section>
+<section id="edit"><div class="wrap split">
+<div><div class="kicker">Media studio</div><h2>One last touch<br>before you send.</h2>
+<p>Pick a photo or video with the paperclip. Preview it full screen, make your edits and add a caption right in the chat.</p>
+<div class="tools" role="group" aria-label="Editor preview">
+<button data-tool="photo" aria-pressed="true"><strong>Photo</strong><span>Draw, add text or start from Edit a copy.</span></button>
+<button data-tool="crop" aria-pressed="false"><strong>Crop</strong><span>Drag the corners, rotate or flip your photo.</span></button>
+<button data-tool="video" aria-pressed="false"><strong>Video</strong><span>Trim on the timeline, preview and mute sound.</span></button>
+</div><p class="hint">The editor uses a dark canvas in both app themes.</p></div>
+<a class="zoom editor" href="images/418/photo-dark.png"><img src="images/418/photo-dark.png" alt="Photo editor in dark mode" loading="lazy"></a>
+</div></section>
+<section class="wrap" id="start"><div class="kicker">Get started</div><h2>Your first conversation</h2>
+<div class="steps"><div><b>01</b><h3>Install Anex</h3><p>Open the signed APK on Android. Updating? Install over your existing copy to keep your chats.</p></div>
+<div><b>02</b><h3>Create a profile</h3><p>Choose a display name, then open Chats and tap <strong>+ → My code</strong> to find your invite.</p></div>
+<div><b>03</b><h3>Invite a friend</h3><p>Share your link privately or scan a friend’s QR code. Open your new chat to send a message.</p></div></div>
+<div class="actions"><a class="cta" href="https://github.com/Anexeus/Anex-Chat-Releases/releases/latest/download/Anex-Chat.apk"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>Download APK</a><a href="https://github.com/Anexeus/Anex-Chat-Releases/releases/latest">Release notes &amp; source ↗</a></div></section>
+</main>
+<footer class="wrap"><a class="logo" href="#top"><img width="38" height="38" src="images/anex.png" alt="">Anex Chat</a><a href="https://github.com/Anexeus/Anex-Chat-Releases/blob/main/TERMS.md">Terms &amp; privacy</a><a href="https://github.com/Anexeus/Anex-Chat-Releases/blob/main/CREDITS.md">Credits</a><a href="https://github.com/Anexeus/Anex-Chat-Releases/issues">Report an issue</a><a href="https://buymeacoffee.com/anexeus">Buy me a coffee ↗</a></footer>
+<dialog aria-label="Enlarged screenshot"><button aria-label="Close preview">×</button><img alt=""></dialog>
+<script src="site.js"></script>
 </body></html>
