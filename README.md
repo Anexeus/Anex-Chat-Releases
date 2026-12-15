@@ -1,47 +1,74 @@
 <div align="center">
-  <img src="images/anex.png" width="84" alt="">
+  <img src="images/anex.png" alt="" width="88">
   <h1>Anex Chat</h1>
-  <p>Plan a trip in a group chat, share a photo, then call a friend and show them your screen.</p>
-  <h3><a href="https://github.com/Anexeus/Anex-Chat-Releases/releases/latest/download/Anex-Chat.apk">Download Anex Chat for Android ↓</a></h3>
-  <p><a href="https://anexeus.github.io/Anex-Chat-Releases/">Share the Anex Chat app page</a></p>
-  <p>Signed APK &nbsp;·&nbsp; Android 8.0 or later &nbsp;·&nbsp; ARM64</p>
+  <p>Private chats, group conversations and one-to-one calls for Android.</p>
+  <h3><a href="https://github.com/Anexeus/Anex-Chat-Releases/releases/latest/download/Anex-Chat.apk">Download the signed Android APK ↓</a></h3>
+  <p>ARM64 &nbsp;·&nbsp; Android 8.0 or later &nbsp;·&nbsp; <a href="https://github.com/Anexeus/Anex-Chat-Releases/releases/latest">Release notes</a></p>
+  <p><a href="#inside-anex-chat">Screenshots</a> &nbsp;·&nbsp; <a href="#edit-before-sending">Media editors</a> &nbsp;·&nbsp; <a href="#get-started">Get started</a> &nbsp;·&nbsp; <a href="https://anexeus.github.io/Anex-Chat-Releases/">Share the app</a></p>
 </div>
 
-![Chat list, a conversation with a photo and voice message, and a call with six controls](images/anex-tour.svg)
-<p align="center"><sub>Illustrated examples with fictional conversations</sub></p>
+## Inside Anex Chat
 
-## What you can do
+**[Build 416](https://github.com/Anexeus/Anex-Chat-Releases/releases/tag/anex-android-416)** brings teal and mint accents to the app, adds photo and video editing, and keeps the quick guide clear of the attachment tray.
 
-| Feature | What you can do |
-| --- | --- |
-| **Chats and groups** | Message one person or a group. Pin a conversation, react with emoji, and find chats with search, filters and lists. |
-| **Voice and video calls** | Start a one-to-one call, switch cameras, use speaker or mute, and share your screen. Keep a video call in view with picture-in-picture. |
-| **Photos and files** | Take a photo, preview recent pictures, send a video or document, or record a voice message. The recent-photo strip is optional. |
-| **Invitations** | Show your QR code, scan a friend’s code or share an invitation link. Keep invite links private. |
-| **Profiles and notes** | Switch between chat profiles and keep a personal list or reminder in Private notes. |
-| **Personalisation** | Choose light or dark mode, adjust glass effects, set a ringtone and turn on app lock. |
-| **Backups** | Save a backup through Android’s file picker before moving to a new phone. |
-
-## Your first conversation
-
-1. Open **Anex-Chat.apk** and tap **Install**. If Android asks, allow installation from the app you used to download it. You can switch that permission off afterward.
-2. Create your profile. On **Chats**, tap **+ → My code** to invite a friend or choose **Scan or paste a code** to accept an invitation.
-3. Open the conversation. Tap the **paperclip** for attachments, the **mic** for a voice note or the **phone** for a voice or video call.
-
-## Light and dark themes
+### Light mode
 
 <div align="center">
-  <img src="images/settings-light.png" width="36%" alt="Anex Chat settings in light mode">
-  &nbsp;&nbsp;
-  <img src="images/settings-dark.png" width="36%" alt="Anex Chat settings in dark mode">
+  <a href="images/416/chats-light.png"><img src="images/416/chats-light.png" width="31%" alt="chats in light mode"></a>
+  <a href="images/416/calls-light.png"><img src="images/416/calls-light.png" width="31%" alt="calls in light mode"></a>
+  <a href="images/416/settings-light.png"><img src="images/416/settings-light.png" width="31%" alt="settings in light mode"></a>
+  <br><sub>Chats &nbsp; · &nbsp; Calls &nbsp; · &nbsp; Settings</sub>
 </div>
 
-Choose your theme in **You → Settings → Appearance**.
+### Dark mode
 
-## Already using Anex Chat?
+<div align="center">
+  <a href="images/416/chats-dark.png"><img src="images/416/chats-dark.png" width="31%" alt="chats in dark mode"></a>
+  <a href="images/416/calls-dark.png"><img src="images/416/calls-dark.png" width="31%" alt="calls in dark mode"></a>
+  <a href="images/416/settings-dark.png"><img src="images/416/settings-dark.png" width="31%" alt="settings in dark mode"></a>
+  <br><sub>Chats &nbsp; · &nbsp; Calls &nbsp; · &nbsp; Settings</sub>
+</div>
 
-Keep your current app installed to preserve your chats. Open **You → Settings → Help & support → Check for updates**, then tap **Download → Install** and confirm **Update** in Android.
+<sub>Captured on Android with build 416. Names, avatars, message previews and activity details use sample data for privacy. Select a screenshot to enlarge it.</sub>
 
-Anex checks the download’s size, SHA-256 digest, package name, build number and signing certificate before offering installation. If a check fails, keep your current app and [report the problem](https://github.com/Anexeus/Anex-Chat-Releases/issues). Leave out chats, contact details, invitations and backups.
+- **Chats** — Pin conversations, filter by unread messages, create lists or save reminders in Private notes.
+- **Calls** — Start a voice or video call from your history. Share your screen or keep a video call visible in picture-in-picture.
+- **Settings** — Open **You → Settings** to change your theme, replay the seven-step guide or check for updates. You can also set a ringtone, enable app lock and manage backups.
 
-[Release notes](https://github.com/Anexeus/Anex-Chat-Releases/releases/latest) · [Terms and privacy](TERMS.md) · [Credits](CREDITS.md) · [AGPL-3.0 source and build instructions](https://github.com/Anexeus/Anex-Chat-Releases/tree/release-sources)
+## Edit before sending
+
+Tap the **paperclip** in a chat, choose an image or video, then tap the **pencil** beside its preview. **Apply** updates the draft. You can review it before tapping **Send**.
+
+### Photos
+
+Rotate, flip or crop to a square while keeping the original photo.
+
+<div align="center">
+  <a href="images/416/photo-light.png"><img src="images/416/photo-light.png" width="40%" alt="photo editor in light mode"></a>
+  <a href="images/416/photo-dark.png"><img src="images/416/photo-dark.png" width="40%" alt="photo editor in dark mode"></a>
+  <br><sub>Light mode &nbsp; · &nbsp; Dark mode</sub>
+</div>
+
+### Videos
+
+Move the sliders to trim the clip, or turn on **Remove sound**. The start point snaps forward to the next video keyframe.
+
+<div align="center">
+  <a href="images/416/video-light.png"><img src="images/416/video-light.png" width="40%" alt="video editor in light mode"></a>
+  <a href="images/416/video-dark.png"><img src="images/416/video-dark.png" width="40%" alt="video editor in dark mode"></a>
+  <br><sub>Light mode &nbsp; · &nbsp; Dark mode</sub>
+</div>
+
+## Get started
+
+1. **Install** the signed **Anex-Chat.apk** above. If Android asks, allow installs from your download app. You can turn this permission off afterward.
+2. **Add a friend** from **Chats → + → My code**, or choose **Scan or paste a code** to accept an invitation. Keep invitation links private.
+3. **Try the editor** in **Private notes** before sharing a photo or clip with a friend.
+
+### Updating an existing installation
+
+Keep the app installed to preserve your chats. Open **You → Settings → Updates**, download the update and tap **Install**. Confirm **Update** in Android.
+
+Anex checks the download size, SHA-256 digest, package name, build number and signing certificate. If a check fails, keep your current app and [report the problem](https://github.com/Anexeus/Anex-Chat-Releases/issues). Leave out chats, contact details, invitations and backups.
+
+[Terms and privacy](TERMS.md) · [Credits](CREDITS.md) · [Matching source and build instructions](https://github.com/Anexeus/Anex-Chat-Releases/tree/release-sources)
