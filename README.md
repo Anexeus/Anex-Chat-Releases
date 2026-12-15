@@ -3,6 +3,7 @@
   <h1>Anex Chat</h1>
   <p>Plan a trip in a group chat, share a photo, then call a friend and show them your screen.</p>
   <h3><a href="https://github.com/Anexeus/Anex-Chat-Releases/releases/latest/download/Anex-Chat.apk">Download Anex Chat for Android ↓</a></h3>
+  <p><a href="https://anexeus.github.io/Anex-Chat-Releases/">Share the Anex Chat app page</a></p>
   <p>Signed APK &nbsp;·&nbsp; Android 8.0 or later &nbsp;·&nbsp; ARM64</p>
 </div>
 
