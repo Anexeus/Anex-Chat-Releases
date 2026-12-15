@@ -1,35 +1,46 @@
 <div align="center">
-  <img src="images/anex.png" width="88" alt="">
+  <img src="images/anex.png" width="84" alt="">
   <h1>Anex Chat</h1>
-  <p>Private messages, group chats, voice and video calls on Android.</p>
-  <p><a href="https://github.com/Anexeus/Anex-Chat-Releases/releases/latest/download/Anex-Chat.apk"><strong>Download Anex Chat for Android</strong></a></p>
-  <p>Android 8.0 or later &nbsp;·&nbsp; ARM64 &nbsp;·&nbsp; Signed APK</p>
+  <p>Plan a trip in a group chat, share a photo, then call a friend and show them your screen.</p>
+  <h3><a href="https://github.com/Anexeus/Anex-Chat-Releases/releases/latest/download/Anex-Chat.apk">Download Anex Chat for Android ↓</a></h3>
+  <p>Signed APK &nbsp;·&nbsp; Android 8.0 or later &nbsp;·&nbsp; ARM64</p>
 </div>
 
-## Get started
+![Chat list, a conversation with a photo and voice message, and a call with six controls](images/anex-tour.svg)
+<p align="center"><sub>Illustrated examples with fictional conversations</sub></p>
 
-1. Open **Anex-Chat.apk** on your phone and tap **Install**. If Android asks, allow installation from the app you used to download the file. You can turn that permission off afterward.
-2. Create a profile, then tap **+** on Chats to share an invitation or scan a friend's code. Keep invitations private.
-3. Open a chat and tap the paperclip to attach media. **Image** opens the system picker. **Show recent photos** lets you choose which photos the tray can display on supported Android versions.
+## What you can do
+
+| Feature | What you can do |
+| --- | --- |
+| **Chats and groups** | Message one person or a group. Pin a conversation, react with emoji, and find chats with search, filters and lists. |
+| **Voice and video calls** | Start a one-to-one call, switch cameras, use speaker or mute, and share your screen. Keep a video call in view with picture-in-picture. |
+| **Photos and files** | Take a photo, preview recent pictures, send a video or document, or record a voice message. The recent-photo strip is optional. |
+| **Invitations** | Show your QR code, scan a friend’s code or share an invitation link. Keep invite links private. |
+| **Profiles and notes** | Switch between chat profiles and keep a personal list or reminder in Private notes. |
+| **Personalisation** | Choose light or dark mode, adjust glass effects, set a ringtone and turn on app lock. |
+| **Backups** | Save a backup through Android’s file picker before moving to a new phone. |
+
+## Your first conversation
+
+1. Open **Anex-Chat.apk** and tap **Install**. If Android asks, allow installation from the app you used to download it. You can switch that permission off afterward.
+2. Create your profile. On **Chats**, tap **+ → My code** to invite a friend or choose **Scan or paste a code** to accept an invitation.
+3. Open the conversation. Tap the **paperclip** for attachments, the **mic** for a voice note or the **phone** for a voice or video call.
 
 ## Light and dark themes
 
 <div align="center">
-  <img src="images/settings-light.png" width="39%" alt="Anex Chat settings in light mode">
+  <img src="images/settings-light.png" width="36%" alt="Anex Chat settings in light mode">
   &nbsp;&nbsp;
-  <img src="images/settings-dark.png" width="39%" alt="Anex Chat settings in dark mode">
+  <img src="images/settings-dark.png" width="36%" alt="Anex Chat settings in dark mode">
 </div>
 
-Choose a theme and adjust glass effects in **You → Settings → Appearance**.
+Choose your theme in **You → Settings → Appearance**.
 
-## Update without losing chats
+## Already using Anex Chat?
 
-Open **You → Settings → Help & support → Check for updates**. Tap **Download**, then **Install** when the download finishes. Confirm **Update** in Android. Keep your existing installation in place.
+Keep your current app installed to preserve your chats. Open **You → Settings → Help & support → Check for updates**, then tap **Download → Install** and confirm **Update** in Android.
 
-Anex checks the downloaded file's size, SHA-256 digest, package name, build number and signing certificate before offering installation. If a check fails, keep your current app and report the error.
+Anex checks the download’s size, SHA-256 digest, package name, build number and signing certificate before offering installation. If a check fails, keep your current app and [report the problem](https://github.com/Anexeus/Anex-Chat-Releases/issues). Leave out chats, contact details, invitations and backups.
 
-## Help and privacy
-
-- [Terms and privacy](TERMS.md)
-- [Report a problem](https://github.com/Anexeus/Anex-Chat-Releases/issues) with your Android version, app build and steps to reproduce it. Leave out chats, invitations, contact details and backup files.
-- [Release notes and matching source](https://github.com/Anexeus/Anex-Chat-Releases/releases) · [AGPL-3.0 and credits](CREDITS.md). Each current release includes an Anex source archive with build instructions and upstream credits.
+[Release notes](https://github.com/Anexeus/Anex-Chat-Releases/releases/latest) · [Terms and privacy](TERMS.md) · [Credits](CREDITS.md) · [AGPL-3.0 source and build instructions](https://github.com/Anexeus/Anex-Chat-Releases/tree/release-sources)

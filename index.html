@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="description" content="Download Anex Chat for Android. Explore group messaging, voice and video calls, screen sharing, photos and private notes.">
+<meta name="referrer" content="no-referrer">
+<title>Anex Chat for Android</title>
+<link rel="icon" href="images/anex.png">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#f7faff;--ink:#0d213d;--muted:#425d7c;--line:#d4e1f0;--link:#0057b3}
+@media(prefers-color-scheme:dark){:root{--bg:#081321;--ink:#f1f7ff;--muted:#b3c7de;--line:#223951;--link:#82c3ff}}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 system-ui,sans-serif}
+main,footer{width:min(100% - 40px,1040px);margin:auto}
+a{color:var(--link);text-underline-offset:4px}
+header{text-align:center;padding:clamp(36px,7vw,80px) 0 28px}
+header img{border-radius:23%;box-shadow:0 12px 30px #007aff24}
+h1,h2,h3{line-height:1.1;letter-spacing:-.035em}
+h1{font-size:clamp(44px,8vw,76px);margin:16px 0}
+h2{font-size:clamp(28px,4vw,40px);margin:0 0 24px}
+h3{font-size:22px;margin:0 0 10px}
+p,small,figcaption{color:var(--muted)}
+p{margin:0 auto 16px}
+header p{max-width:580px;font-size:clamp(18px,3vw,22px)}
+.download{display:inline-flex;align-items:center;gap:14px;padding:15px 25px;background:#075fc5;color:white;font-weight:700;border-radius:99px;text-decoration:none;margin:10px auto;box-shadow:0 6px 22px #007aff26}
+.download:hover{background:#00489a}
+small{display:block;font-size:14px}
+figure{margin:0 auto;text-align:center}
+figure img{display:block;width:100%;height:auto}
+figcaption{font-size:14px;margin:10px}
+section{margin:clamp(44px,7vw,78px) 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(290px,100%),1fr));gap:20px 32px}
+article,footer{border-top:1px solid var(--line);padding-top:20px}
+.themes{display:flex;align-items:center;gap:6%}
+.shots{display:flex;flex:0 0 48%;justify-content:space-between}
+.shots img{width:48%;height:auto;border-radius:20px;border:1px solid var(--line)}
+footer{display:flex;gap:14px 24px;flex-wrap:wrap;font-size:14px;padding-bottom:40px}
+@media(max-width:680px){.themes{display:block}.shots{margin-top:22px}.grid{gap:6px}header{padding-bottom:22px}}
+</style>
+</head>
+<body>
+<main>
+<header>
+<img src="images/anex.png" width="80" height="80" alt="">
+<h1>Anex Chat</h1>
+<p>Make plans in a group chat. Share a photo from the trail. Bring a friend along on a video call.</p>
+<a class="download" href="https://github.com/Anexeus/Anex-Chat-Releases/releases/latest/download/Anex-Chat.apk">Download for Android <span aria-hidden="true">↓</span></a>
+<small>Signed APK · Android 8.0 or later · ARM64</small>
+</header>
+<figure><a href="images/anex-tour.svg"><img src="images/anex-tour.svg" width="1080" height="700" alt="Chats, a photo and voice note, and the voice call controls. Open to zoom."></a>
+<figcaption>Illustrated examples with fictional conversations</figcaption></figure>
+<section><h2>Inside Anex Chat</h2><div class="grid">
+<article><h3>Chats and groups</h3><p>Message one person or a group. Pin a conversation, react with emoji, and find chats with search, filters and lists.</p></article>
+<article><h3>Voice and video calls</h3><p>Start a one-to-one call, switch cameras, use speaker or mute, and share your screen. Keep a video call in view with picture-in-picture.</p></article>
+<article><h3>Photos and files</h3><p>Take a photo, preview recent pictures, send a video or document, or record a voice message. The recent-photo strip is optional.</p></article>
+<article><h3>Invitations</h3><p>Show your QR code, scan a friend’s code or share an invitation link. Keep invite links private.</p></article>
+<article><h3>Profiles and notes</h3><p>Switch between chat profiles and keep a personal list or reminder in Private notes.</p></article>
+<article><h3>Backups</h3><p>Save a backup through Android’s file picker before moving to a new phone.</p></article>
+</div></section>
+<section class="themes"><div><h2>Light or dark</h2><p>Choose your theme and adjust glass effects in <strong>You → Settings → Appearance</strong>.</p><p>Set a call ringtone or turn on app lock from Settings.</p></div>
+<div class="shots"><img loading="lazy" src="images/settings-light.png" alt="Light Settings screen"><img loading="lazy" src="images/settings-dark.png" alt="Dark Settings screen"></div></section>
+<section><h2>Get started</h2>
+<p>Open <strong>Anex-Chat.apk</strong> and tap <strong>Install</strong>. Create a profile, then tap <strong>+ → My code</strong> to invite a friend. Keep your invitation private.</p>
+<p><strong>Already installed?</strong> Keep your app and open <strong>You → Settings → Help &amp; support → Check for updates</strong>. Tap <strong>Download</strong>, then <strong>Install</strong> and confirm <strong>Update</strong>.</p></section>
+</main>
+<footer><a href="https://github.com/Anexeus/Anex-Chat-Releases/issues">Get help</a><a href="https://github.com/Anexeus/Anex-Chat-Releases/blob/main/TERMS.md">Terms and privacy</a><a href="https://github.com/Anexeus/Anex-Chat-Releases/blob/main/CREDITS.md">Credits</a><a href="https://github.com/Anexeus/Anex-Chat-Releases/tree/release-sources">AGPL-3.0 source and build instructions</a></footer>
+</body>
+</html>
