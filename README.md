@@ -4,6 +4,7 @@ These are the matching sources for the published Android packages. For the insta
 
 | Build | Source and build instructions | SHA-256 |
 | --- | --- | --- |
+| 430 | [Download ZIP](https://github.com/Anexeus/Anex-Chat-Releases/releases/download/anex-android-430/Anex-Chat-430-source.zip) | `3df326b042a2469f2411d10f87109d6546ee855ce730ef20f914743dfb50ffd9` |
 | 402 | [Download ZIP](https://raw.githubusercontent.com/Anexeus/Anex-Chat-Releases/release-sources/Anex-Chat-402-source.zip) | `970656a95268e008f80ed8f267b81e9811572eee965ef47f0b2081ad409bf2d4` |
 | 404 | [Download ZIP](https://raw.githubusercontent.com/Anexeus/Anex-Chat-Releases/release-sources/Anex-Chat-404-source.zip) | `bf1dd5e3fce0c79b300fc7f6df7b1217b21d79e421171ff09e02173e5cd2cad5` |
 | 405 | [Download ZIP](https://raw.githubusercontent.com/Anexeus/Anex-Chat-Releases/release-sources/Anex-Chat-405-source.zip) | `98586eb06fb71d3f6db157927f3b53b88dc7b1b2de0d5f8843bafa66a5ddfdf2` |
